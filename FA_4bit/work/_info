@@ -1,0 +1,71 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Dell/Desktop/Gvim/fucntion/FA_4bit
+vFA_4bit
+!s110 1755414546
+!i10b 1
+!s100 YDgD4SodUlcRHAKaG=F1h3
+IC=4X4;_WF4_>GGkO`^CZz0
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1755413165
+Z2 8fa_4bit.v
+Z3 Ffa_4bit.v
+L0 1
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1755414546.000000
+!s107 fa_4bit.v|
+!s90 -reportprogress|300|fa_4bit.v|
+!i113 1
+Z5 tCvgOpt 0
+n@f@a_4bit
+vfa_4bit
+Z6 !s110 1755414684
+!i10b 1
+!s100 ^IQlPIb0m4C70NS4YLIjm2
+In@2`A^<GBCU;R;I?D:Ycn0
+R1
+R0
+w1755414617
+R2
+R3
+L0 1
+R4
+r1
+!s85 0
+31
+Z7 !s108 1755414683.000000
+Z8 !s107 fa_4bit.v|tb.v|
+Z9 !s90 -reportprogress|300|tb.v|
+!i113 1
+R5
+vtb
+R6
+!i10b 1
+!s100 OJR^Rh=6=V0g`:SL<WW7o0
+INl]UjK^lMdQCQiU:ne7L@2
+R1
+R0
+w1755413227
+8tb.v
+Ftb.v
+L0 2
+R4
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R5
